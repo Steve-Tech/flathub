@@ -47,6 +47,9 @@ modules:
 
       - generated-sources.json
 
+      - type: patch
+        path: 0001-Disable-checksums-offline.patch
+
       - type: script
         dest-filename: trilium.sh
         commands:
